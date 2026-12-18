@@ -1,14 +1,19 @@
 {
     "schemaVersion":  1,
-    "latestDate":  "2026-12-17",
+    "latestDate":  "2026-12-18",
     "earliestDate":  "2026-04-25",
-    "entryCount":  235,
+    "entryCount":  236,
     "source":  {
                    "repository":  "silvershadowkat/pokerogue-offline",
                    "branch":  "seed",
                    "path":  "docs/daily-seeds.json"
                },
     "entries":  [
+                    {
+                        "date":  "2026-12-18",
+                        "format":  "seed",
+                        "seed":  "ln4iFJ4KWOR7HIMGi+ppWw=="
+                    },
                     {
                         "date":  "2026-12-17",
                         "format":  "seed",
